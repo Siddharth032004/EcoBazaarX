@@ -6,7 +6,7 @@ EcoBazaar is a next-generation e-commerce platform designed to promote sustainab
 ## 🛑 Problem Statement
 Online shopping hides the environmental cost of products. Consumers do not know how much carbon is generated or saved when choosing eco-friendly alternatives, which makes sustainable decision-making difficult.
 
-## 3️⃣ Solution Overview
+## * Solution Overview *
 EcoBazzar is a green e-commerce platform that:
 *   **Displays carbon footprint** generated vs carbon saved for each product 📊
 *   **Encourages users** to choose eco-friendly alternatives 🌱
