@@ -6,7 +6,7 @@ EcoBazaar is a next-generation e-commerce platform designed to promote sustainab
 ## 🛑 Problem Statement
 Online shopping hides the environmental cost of products. Consumers do not know how much carbon is generated or saved when choosing eco-friendly alternatives, which makes sustainable decision-making difficult.
 
-## * Solution Overview *
+## 3️⃣ Solution Overview
 EcoBazzar is a green e-commerce platform that:
 *   **Displays carbon footprint** generated vs carbon saved for each product 📊
 *   **Encourages users** to choose eco-friendly alternatives 🌱
@@ -87,7 +87,7 @@ npm run dev
 ## 📸 Application Screenshots
 
 ### 🏠 Home Page
-![Home Page](screenshots/home.png)git
+![Home Page](screenshots/home.png)
 
 ### ➕ Add Product (Eco Impact Inputs)
 ![Add Product](screenshots/add-product.png)
@@ -95,17 +95,17 @@ npm run dev
 ### 📦 Product Details (CO₂ Saved)
 ![Product Details](screenshots/product-details.png)
 
-### 🛒 Cart Page
-![Cart Page](screenshots/cart.png)
-
 ### 🚚 Checkout & Order Summary (Final CO₂ Saved)
 ![Order Summary](screenshots/order-summary.png)
 
-### 👤 User Dashboard
-![User Dashboard](screenshots/user-dashboard.png)
+### 👤 Customer Dashboard
+![User Dashboard](screenshots/Customer-dashboard.png)
 
 ### 👮 Admin Dashboard
 ![Admin Dashboard](screenshots/admin-dashboard.png)
 
 ### 🏪 Seller Dashboard
 ![Seller Dashboard](screenshots/seller-dashboard.png)
+
+### 🛒 Leaderboard Ranking
+![Leaderboard page](screenshots/Leaderboard.png)
