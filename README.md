@@ -92,6 +92,9 @@ npm run dev
 ### ➕ Add Product (Eco Impact Inputs)
 ![Add Product](screenshots/add-product.png)
 
+### 📦 ECO-IMPACT Calculation 
+![Product Details](screenshots/image.png)
+
 ### 📦 Product Details (CO₂ Saved)
 ![Product Details](screenshots/product-details.png)
 
